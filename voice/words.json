@@ -1,0 +1,1132 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.069
+ },
+ {
+  "word": "hailstorm",
+  "start": 0.109,
+  "end": 0.451
+ },
+ {
+  "word": "stopped",
+  "start": 0.491,
+  "end": 0.765
+ },
+ {
+  "word": "both",
+  "start": 0.805,
+  "end": 0.976
+ },
+ {
+  "word": "engines",
+  "start": 1.016,
+  "end": 1.29
+ },
+ {
+  "word": "of",
+  "start": 1.33,
+  "end": 1.433
+ },
+ {
+  "word": "a",
+  "start": 1.473,
+  "end": 1.542
+ },
+ {
+  "word": "brand-new",
+  "start": 1.582,
+  "end": 1.924
+ },
+ {
+  "word": "jet,",
+  "start": 1.964,
+  "end": 2.135
+ },
+ {
+  "word": "so",
+  "start": 2.175,
+  "end": 2.278
+ },
+ {
+  "word": "its",
+  "start": 2.318,
+  "end": 2.455
+ },
+ {
+  "word": "pilots",
+  "start": 2.495,
+  "end": 2.735
+ },
+ {
+  "word": "landed",
+  "start": 2.775,
+  "end": 3.015
+ },
+ {
+  "word": "it",
+  "start": 3.055,
+  "end": 3.157
+ },
+ {
+  "word": "on",
+  "start": 3.197,
+  "end": 3.3
+ },
+ {
+  "word": "a",
+  "start": 3.34,
+  "end": 3.409
+ },
+ {
+  "word": "grass",
+  "start": 3.449,
+  "end": 3.654
+ },
+ {
+  "word": "bank.",
+  "start": 3.694,
+  "end": 3.9
+ },
+ {
+  "word": "On",
+  "start": 3.9,
+  "end": 4.008
+ },
+ {
+  "word": "the",
+  "start": 4.048,
+  "end": 4.193
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 4.233,
+  "end": 4.739
+ },
+ {
+  "word": "of",
+  "start": 4.779,
+  "end": 4.888
+ },
+ {
+  "word": "May,",
+  "start": 4.928,
+  "end": 5.109
+ },
+ {
+  "word": "nineteen",
+  "start": 5.149,
+  "end": 5.474
+ },
+ {
+  "word": "eighty-eight,",
+  "start": 5.514,
+  "end": 6.02
+ },
+ {
+  "word": "TACA",
+  "start": 6.06,
+  "end": 6.241
+ },
+ {
+  "word": "Flight",
+  "start": 6.281,
+  "end": 6.534
+ },
+ {
+  "word": "one-ten",
+  "start": 6.574,
+  "end": 6.864
+ },
+ {
+  "word": "descended",
+  "start": 6.904,
+  "end": 7.266
+ },
+ {
+  "word": "toward",
+  "start": 7.306,
+  "end": 7.559
+ },
+ {
+  "word": "New",
+  "start": 7.599,
+  "end": 7.743
+ },
+ {
+  "word": "Orleans",
+  "start": 7.783,
+  "end": 8.073
+ },
+ {
+  "word": "with",
+  "start": 8.113,
+  "end": 8.294
+ },
+ {
+  "word": "forty-five",
+  "start": 8.334,
+  "end": 8.731
+ },
+ {
+  "word": "aboard.",
+  "start": 8.771,
+  "end": 9.061
+ },
+ {
+  "word": "The",
+  "start": 9.061,
+  "end": 9.217
+ },
+ {
+  "word": "Boeing",
+  "start": 9.257,
+  "end": 9.531
+ },
+ {
+  "word": "seven",
+  "start": 9.571,
+  "end": 9.805
+ },
+ {
+  "word": "thirty-seven",
+  "start": 9.845,
+  "end": 10.354
+ },
+ {
+  "word": "was",
+  "start": 10.394,
+  "end": 10.55
+ },
+ {
+  "word": "two",
+  "start": 10.59,
+  "end": 10.747
+ },
+ {
+  "word": "weeks",
+  "start": 10.787,
+  "end": 11.021
+ },
+ {
+  "word": "into",
+  "start": 11.061,
+  "end": 11.257
+ },
+ {
+  "word": "service.",
+  "start": 11.297,
+  "end": 11.648
+ },
+ {
+  "word": "Captain",
+  "start": 11.648,
+  "end": 11.975
+ },
+ {
+  "word": "Carlos",
+  "start": 12.015,
+  "end": 12.301
+ },
+ {
+  "word": "Dardano",
+  "start": 12.341,
+  "end": 12.668
+ },
+ {
+  "word": "was",
+  "start": 12.708,
+  "end": 12.871
+ },
+ {
+  "word": "twenty-nine,",
+  "start": 12.911,
+  "end": 13.442
+ },
+ {
+  "word": "flew",
+  "start": 13.482,
+  "end": 13.687
+ },
+ {
+  "word": "with",
+  "start": 13.727,
+  "end": 13.931
+ },
+ {
+  "word": "one",
+  "start": 13.971,
+  "end": 14.134
+ },
+ {
+  "word": "eye,",
+  "start": 14.174,
+  "end": 14.379
+ },
+ {
+  "word": "and",
+  "start": 14.419,
+  "end": 14.582
+ },
+ {
+  "word": "had",
+  "start": 14.622,
+  "end": 14.785
+ },
+ {
+  "word": "thirteen",
+  "start": 14.825,
+  "end": 15.193
+ },
+ {
+  "word": "thousand",
+  "start": 15.233,
+  "end": 15.601
+ },
+ {
+  "word": "hours.",
+  "start": 15.641,
+  "end": 15.927
+ },
+ {
+  "word": "Storms",
+  "start": 15.927,
+  "end": 16.191
+ },
+ {
+  "word": "filled",
+  "start": 16.231,
+  "end": 16.496
+ },
+ {
+  "word": "the",
+  "start": 16.536,
+  "end": 16.688
+ },
+ {
+  "word": "radar,",
+  "start": 16.728,
+  "end": 16.992
+ },
+ {
+  "word": "so",
+  "start": 17.032,
+  "end": 17.146
+ },
+ {
+  "word": "the",
+  "start": 17.186,
+  "end": 17.337
+ },
+ {
+  "word": "crew",
+  "start": 17.377,
+  "end": 17.566
+ },
+ {
+  "word": "threaded",
+  "start": 17.606,
+  "end": 17.947
+ },
+ {
+  "word": "what",
+  "start": 17.987,
+  "end": 18.176
+ },
+ {
+  "word": "looked",
+  "start": 18.216,
+  "end": 18.481
+ },
+ {
+  "word": "like",
+  "start": 18.521,
+  "end": 18.71
+ },
+ {
+  "word": "a",
+  "start": 18.75,
+  "end": 18.826
+ },
+ {
+  "word": "lighter",
+  "start": 18.866,
+  "end": 19.168
+ },
+ {
+  "word": "gap.",
+  "start": 19.208,
+  "end": 19.397
+ },
+ {
+  "word": "Instead,",
+  "start": 19.397,
+  "end": 19.747
+ },
+ {
+  "word": "torrential",
+  "start": 19.787,
+  "end": 20.214
+ },
+ {
+  "word": "rain",
+  "start": 20.254,
+  "end": 20.448
+ },
+ {
+  "word": "and",
+  "start": 20.488,
+  "end": 20.643
+ },
+ {
+  "word": "thirty",
+  "start": 20.683,
+  "end": 20.955
+ },
+ {
+  "word": "seconds",
+  "start": 20.995,
+  "end": 21.305
+ },
+ {
+  "word": "of",
+  "start": 21.345,
+  "end": 21.462
+ },
+ {
+  "word": "hail",
+  "start": 21.502,
+  "end": 21.696
+ },
+ {
+  "word": "hammered",
+  "start": 21.736,
+  "end": 22.085
+ },
+ {
+  "word": "the",
+  "start": 22.125,
+  "end": 22.281
+ },
+ {
+  "word": "jet.",
+  "start": 22.321,
+  "end": 22.515
+ },
+ {
+  "word": "At",
+  "start": 22.515,
+  "end": 22.641
+ },
+ {
+  "word": "sixteen",
+  "start": 22.681,
+  "end": 23.016
+ },
+ {
+  "word": "thousand",
+  "start": 23.056,
+  "end": 23.433
+ },
+ {
+  "word": "five",
+  "start": 23.473,
+  "end": 23.682
+ },
+ {
+  "word": "hundred",
+  "start": 23.722,
+  "end": 24.058
+ },
+ {
+  "word": "feet,",
+  "start": 24.098,
+  "end": 24.349
+ },
+ {
+  "word": "both",
+  "start": 24.389,
+  "end": 24.599
+ },
+ {
+  "word": "engines",
+  "start": 24.639,
+  "end": 24.974
+ },
+ {
+  "word": "flamed",
+  "start": 25.014,
+  "end": 25.307
+ },
+ {
+  "word": "out.",
+  "start": 25.347,
+  "end": 25.557
+ },
+ {
+  "word": "The",
+  "start": 25.557,
+  "end": 25.773
+ },
+ {
+  "word": "airliner",
+  "start": 25.813,
+  "end": 26.299
+ },
+ {
+  "word": "became",
+  "start": 26.339,
+  "end": 26.717
+ },
+ {
+  "word": "a",
+  "start": 26.757,
+  "end": 26.865
+ },
+ {
+  "word": "glider.",
+  "start": 26.905,
+  "end": 27.337
+ },
+ {
+  "word": "Luckily,",
+  "start": 27.337,
+  "end": 27.686
+ },
+ {
+  "word": "auxiliary",
+  "start": 27.726,
+  "end": 28.114
+ },
+ {
+  "word": "power",
+  "start": 28.154,
+  "end": 28.386
+ },
+ {
+  "word": "restored",
+  "start": 28.426,
+  "end": 28.775
+ },
+ {
+  "word": "electricity.",
+  "start": 28.815,
+  "end": 29.319
+ },
+ {
+  "word": "Unluckily,",
+  "start": 29.319,
+  "end": 29.733
+ },
+ {
+  "word": "restarted",
+  "start": 29.773,
+  "end": 30.149
+ },
+ {
+  "word": "engines",
+  "start": 30.189,
+  "end": 30.489
+ },
+ {
+  "word": "overheated",
+  "start": 30.529,
+  "end": 30.943
+ },
+ {
+  "word": "without",
+  "start": 30.983,
+  "end": 31.283
+ },
+ {
+  "word": "useful",
+  "start": 31.323,
+  "end": 31.586
+ },
+ {
+  "word": "thrust,",
+  "start": 31.626,
+  "end": 31.927
+ },
+ {
+  "word": "so",
+  "start": 31.967,
+  "end": 32.08
+ },
+ {
+  "word": "the",
+  "start": 32.12,
+  "end": 32.27
+ },
+ {
+  "word": "pilots",
+  "start": 32.31,
+  "end": 32.573
+ },
+ {
+  "word": "shut",
+  "start": 32.613,
+  "end": 32.801
+ },
+ {
+  "word": "them",
+  "start": 32.841,
+  "end": 33.029
+ },
+ {
+  "word": "down.",
+  "start": 33.069,
+  "end": 33.295
+ },
+ {
+  "word": "No",
+  "start": 33.295,
+  "end": 33.431
+ },
+ {
+  "word": "airport",
+  "start": 33.471,
+  "end": 33.834
+ },
+ {
+  "word": "was",
+  "start": 33.874,
+  "end": 34.056
+ },
+ {
+  "word": "reachable.",
+  "start": 34.096,
+  "end": 34.596
+ },
+ {
+  "word": "Below",
+  "start": 34.596,
+  "end": 34.863
+ },
+ {
+  "word": "lay",
+  "start": 34.903,
+  "end": 35.082
+ },
+ {
+  "word": "swamp",
+  "start": 35.122,
+  "end": 35.39
+ },
+ {
+  "word": "and",
+  "start": 35.43,
+  "end": 35.609
+ },
+ {
+  "word": "a",
+  "start": 35.649,
+  "end": 35.738
+ },
+ {
+  "word": "wide",
+  "start": 35.778,
+  "end": 36.001
+ },
+ {
+  "word": "canal,",
+  "start": 36.041,
+  "end": 36.354
+ },
+ {
+  "word": "and",
+  "start": 36.394,
+  "end": 36.572
+ },
+ {
+  "word": "ditching",
+  "start": 36.612,
+  "end": 37.014
+ },
+ {
+  "word": "looked",
+  "start": 37.054,
+  "end": 37.366
+ },
+ {
+  "word": "likely.",
+  "start": 37.406,
+  "end": 37.764
+ },
+ {
+  "word": "Then",
+  "start": 37.764,
+  "end": 37.979
+ },
+ {
+  "word": "First",
+  "start": 38.019,
+  "end": 38.277
+ },
+ {
+  "word": "Officer",
+  "start": 38.317,
+  "end": 38.662
+ },
+ {
+  "word": "Dionisio",
+  "start": 38.702,
+  "end": 39.089
+ },
+ {
+  "word": "Lopez",
+  "start": 39.129,
+  "end": 39.388
+ },
+ {
+  "word": "spotted",
+  "start": 39.428,
+  "end": 39.772
+ },
+ {
+  "word": "a",
+  "start": 39.812,
+  "end": 39.898
+ },
+ {
+  "word": "grass",
+  "start": 39.938,
+  "end": 40.197
+ },
+ {
+  "word": "levee",
+  "start": 40.237,
+  "end": 40.495
+ },
+ {
+  "word": "beside",
+  "start": 40.535,
+  "end": 40.836
+ },
+ {
+  "word": "a",
+  "start": 40.876,
+  "end": 40.963
+ },
+ {
+  "word": "NASA",
+  "start": 41.003,
+  "end": 41.218
+ },
+ {
+  "word": "facility.",
+  "start": 41.258,
+  "end": 41.688
+ },
+ {
+  "word": "Dardano",
+  "start": 41.688,
+  "end": 42.028
+ },
+ {
+  "word": "sideslipped",
+  "start": 42.068,
+  "end": 42.577
+ },
+ {
+  "word": "away",
+  "start": 42.617,
+  "end": 42.83
+ },
+ {
+  "word": "height",
+  "start": 42.87,
+  "end": 43.167
+ },
+ {
+  "word": "and",
+  "start": 43.207,
+  "end": 43.377
+ },
+ {
+  "word": "speed,",
+  "start": 43.417,
+  "end": 43.714
+ },
+ {
+  "word": "and",
+  "start": 43.754,
+  "end": 43.923
+ },
+ {
+  "word": "put",
+  "start": 43.963,
+  "end": 44.133
+ },
+ {
+  "word": "the",
+  "start": 44.173,
+  "end": 44.343
+ },
+ {
+  "word": "silent",
+  "start": 44.383,
+  "end": 44.68
+ },
+ {
+  "word": "jet",
+  "start": 44.72,
+  "end": 44.89
+ },
+ {
+  "word": "on",
+  "start": 44.93,
+  "end": 45.057
+ },
+ {
+  "word": "the",
+  "start": 45.097,
+  "end": 45.267
+ },
+ {
+  "word": "narrow",
+  "start": 45.307,
+  "end": 45.604
+ },
+ {
+  "word": "strip.",
+  "start": 45.644,
+  "end": 45.941
+ },
+ {
+  "word": "All",
+  "start": 45.941,
+  "end": 46.106
+ },
+ {
+  "word": "forty-five",
+  "start": 46.146,
+  "end": 46.598
+ },
+ {
+  "word": "survived,",
+  "start": 46.638,
+  "end": 47.049
+ },
+ {
+  "word": "with",
+  "start": 47.089,
+  "end": 47.294
+ },
+ {
+  "word": "only",
+  "start": 47.334,
+  "end": 47.539
+ },
+ {
+  "word": "minor",
+  "start": 47.579,
+  "end": 47.826
+ },
+ {
+  "word": "injuries.",
+  "start": 47.866,
+  "end": 48.277
+ },
+ {
+  "word": "Think",
+  "start": 48.277,
+  "end": 48.496
+ },
+ {
+  "word": "of",
+  "start": 48.536,
+  "end": 48.645
+ },
+ {
+  "word": "a",
+  "start": 48.685,
+  "end": 48.758
+ },
+ {
+  "word": "campfire",
+  "start": 48.798,
+  "end": 49.127
+ },
+ {
+  "word": "under",
+  "start": 49.167,
+  "end": 49.386
+ },
+ {
+  "word": "a",
+  "start": 49.426,
+  "end": 49.499
+ },
+ {
+  "word": "waterfall:",
+  "start": 49.539,
+  "end": 49.941
+ },
+ {
+  "word": "at",
+  "start": 49.981,
+  "end": 50.091
+ },
+ {
+  "word": "low",
+  "start": 50.131,
+  "end": 50.277
+ },
+ {
+  "word": "power,",
+  "start": 50.317,
+  "end": 50.572
+ },
+ {
+  "word": "the",
+  "start": 50.612,
+  "end": 50.758
+ },
+ {
+  "word": "engines",
+  "start": 50.798,
+  "end": 51.09
+ },
+ {
+  "word": "swallowed",
+  "start": 51.13,
+  "end": 51.496
+ },
+ {
+  "word": "more",
+  "start": 51.536,
+  "end": 51.718
+ },
+ {
+  "word": "water",
+  "start": 51.758,
+  "end": 51.977
+ },
+ {
+  "word": "and",
+  "start": 52.017,
+  "end": 52.163
+ },
+ {
+  "word": "hail",
+  "start": 52.203,
+  "end": 52.386
+ },
+ {
+  "word": "than",
+  "start": 52.426,
+  "end": 52.609
+ },
+ {
+  "word": "their",
+  "start": 52.649,
+  "end": 52.868
+ },
+ {
+  "word": "flames",
+  "start": 52.908,
+  "end": 53.163
+ },
+ {
+  "word": "could",
+  "start": 53.203,
+  "end": 53.422
+ },
+ {
+  "word": "survive.",
+  "start": 53.462,
+  "end": 53.791
+ },
+ {
+  "word": "Investigators",
+  "start": 53.791,
+  "end": 54.324
+ },
+ {
+  "word": "found",
+  "start": 54.364,
+  "end": 54.593
+ },
+ {
+  "word": "certification",
+  "start": 54.633,
+  "end": 55.166
+ },
+ {
+  "word": "tests",
+  "start": 55.206,
+  "end": 55.435
+ },
+ {
+  "word": "had",
+  "start": 55.475,
+  "end": 55.627
+ },
+ {
+  "word": "underestimated",
+  "start": 55.667,
+  "end": 56.239
+ },
+ {
+  "word": "such",
+  "start": 56.279,
+  "end": 56.469
+ },
+ {
+  "word": "thunderstorm",
+  "start": 56.509,
+  "end": 57.005
+ },
+ {
+  "word": "downpours.",
+  "start": 57.045,
+  "end": 57.464
+ },
+ {
+  "word": "Days",
+  "start": 57.464,
+  "end": 57.638
+ },
+ {
+  "word": "later,",
+  "start": 57.678,
+  "end": 57.923
+ },
+ {
+  "word": "with",
+  "start": 57.963,
+  "end": 58.137
+ },
+ {
+  "word": "an",
+  "start": 58.177,
+  "end": 58.282
+ },
+ {
+  "word": "engine",
+  "start": 58.322,
+  "end": 58.566
+ },
+ {
+  "word": "changed",
+  "start": 58.606,
+  "end": 58.885
+ },
+ {
+  "word": "on",
+  "start": 58.925,
+  "end": 59.03
+ },
+ {
+  "word": "site,",
+  "start": 59.07,
+  "end": 59.279
+ },
+ {
+  "word": "the",
+  "start": 59.319,
+  "end": 59.459
+ },
+ {
+  "word": "jet",
+  "start": 59.499,
+  "end": 59.639
+ },
+ {
+  "word": "took",
+  "start": 59.679,
+  "end": 59.853
+ },
+ {
+  "word": "off",
+  "start": 59.893,
+  "end": 60.033
+ },
+ {
+  "word": "from",
+  "start": 60.073,
+  "end": 60.247
+ },
+ {
+  "word": "a",
+  "start": 60.287,
+  "end": 60.357
+ },
+ {
+  "word": "road.",
+  "start": 60.397,
+  "end": 60.606
+ },
+ {
+  "word": "Its",
+  "start": 60.606,
+  "end": 60.759
+ },
+ {
+  "word": "runway",
+  "start": 60.799,
+  "end": 61.065
+ },
+ {
+  "word": "had",
+  "start": 61.105,
+  "end": 61.257
+ },
+ {
+  "word": "been",
+  "start": 61.297,
+  "end": 61.487
+ },
+ {
+  "word": "a",
+  "start": 61.527,
+  "end": 61.603
+ },
+ {
+  "word": "grass",
+  "start": 61.643,
+  "end": 61.871
+ },
+ {
+  "word": "bank,",
+  "start": 61.911,
+  "end": 62.139
+ },
+ {
+  "word": "yet",
+  "start": 62.179,
+  "end": 62.331
+ },
+ {
+  "word": "it",
+  "start": 62.371,
+  "end": 62.485
+ },
+ {
+  "word": "simply",
+  "start": 62.525,
+  "end": 62.791
+ },
+ {
+  "word": "went",
+  "start": 62.831,
+  "end": 63.021
+ },
+ {
+  "word": "back",
+  "start": 63.061,
+  "end": 63.251
+ },
+ {
+  "word": "to",
+  "start": 63.291,
+  "end": 63.405
+ },
+ {
+  "word": "work.",
+  "start": 63.445,
+  "end": 63.673
+ }
+]

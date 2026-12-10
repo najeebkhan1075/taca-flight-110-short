@@ -1,0 +1,140 @@
+{
+ "full_duration": 63.6735,
+ "sentence_sum_raw": 74.778291,
+ "scale": 0.8514971276891043,
+ "sentences": [
+  {
+   "sentence": "A hailstorm stopped both engines of a brand-new jet, so its pilots landed it on a grass bank.",
+   "start": 0.0,
+   "end": 3.9,
+   "duration": 3.9,
+   "words": 18
+  },
+  {
+   "sentence": "On the twenty-fourth of May, nineteen eighty-eight, TACA Flight one-ten descended toward New Orleans with forty-five aboard.",
+   "start": 3.9,
+   "end": 9.061,
+   "duration": 5.161,
+   "words": 17
+  },
+  {
+   "sentence": "The Boeing seven thirty-seven was two weeks into service.",
+   "start": 9.061,
+   "end": 11.648,
+   "duration": 2.588,
+   "words": 9
+  },
+  {
+   "sentence": "Captain Carlos Dardano was twenty-nine, flew with one eye, and had thirteen thousand hours.",
+   "start": 11.648,
+   "end": 15.927,
+   "duration": 4.278,
+   "words": 14
+  },
+  {
+   "sentence": "Storms filled the radar, so the crew threaded what looked like a lighter gap.",
+   "start": 15.927,
+   "end": 19.397,
+   "duration": 3.471,
+   "words": 14
+  },
+  {
+   "sentence": "Instead, torrential rain and thirty seconds of hail hammered the jet.",
+   "start": 19.397,
+   "end": 22.515,
+   "duration": 3.118,
+   "words": 11
+  },
+  {
+   "sentence": "At sixteen thousand five hundred feet, both engines flamed out.",
+   "start": 22.515,
+   "end": 25.557,
+   "duration": 3.042,
+   "words": 10
+  },
+  {
+   "sentence": "The airliner became a glider.",
+   "start": 25.557,
+   "end": 27.337,
+   "duration": 1.78,
+   "words": 5
+  },
+  {
+   "sentence": "Luckily, auxiliary power restored electricity.",
+   "start": 27.337,
+   "end": 29.319,
+   "duration": 1.982,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, restarted engines overheated without useful thrust, so the pilots shut them down.",
+   "start": 29.319,
+   "end": 33.295,
+   "duration": 3.975,
+   "words": 13
+  },
+  {
+   "sentence": "No airport was reachable.",
+   "start": 33.295,
+   "end": 34.596,
+   "duration": 1.301,
+   "words": 4
+  },
+  {
+   "sentence": "Below lay swamp and a wide canal, and ditching looked likely.",
+   "start": 34.596,
+   "end": 37.764,
+   "duration": 3.168,
+   "words": 11
+  },
+  {
+   "sentence": "Then First Officer Dionisio Lopez spotted a grass levee beside a NASA facility.",
+   "start": 37.764,
+   "end": 41.688,
+   "duration": 3.925,
+   "words": 13
+  },
+  {
+   "sentence": "Dardano sideslipped away height and speed, and put the silent jet on the narrow strip.",
+   "start": 41.688,
+   "end": 45.941,
+   "duration": 4.253,
+   "words": 15
+  },
+  {
+   "sentence": "All forty-five survived, with only minor injuries.",
+   "start": 45.941,
+   "end": 48.277,
+   "duration": 2.335,
+   "words": 7
+  },
+  {
+   "sentence": "Think of a campfire under a waterfall: at low power, the engines swallowed more water and hail than their flames could survive.",
+   "start": 48.277,
+   "end": 53.791,
+   "duration": 5.514,
+   "words": 22
+  },
+  {
+   "sentence": "Investigators found certification tests had underestimated such thunderstorm downpours.",
+   "start": 53.791,
+   "end": 57.464,
+   "duration": 3.673,
+   "words": 9
+  },
+  {
+   "sentence": "Days later, with an engine changed on site, the jet took off from a road.",
+   "start": 57.464,
+   "end": 60.606,
+   "duration": 3.143,
+   "words": 15
+  },
+  {
+   "sentence": "Its runway had been a grass bank, yet it simply went back to work.",
+   "start": 60.606,
+   "end": 63.674,
+   "duration": 3.067,
+   "words": 14
+  }
+ ]
+}

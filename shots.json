@@ -1,0 +1,15 @@
+{
+ "duration_s": 63.673,
+ "flash": [117, 121],
+ "fps": 30,
+ "note": "1 hook levee, 2 descent New Orleans, 3 new jet pilots, 4 radar gap storm, 5 hail, 6 flameout glide, 7 luckily/unluckily restart, 8 canal no airport, 9 Lopez levee NASA, 10 sideslip landing, 11 all survived, 12 campfire waterfall, 13 investigators engine test, 14 golden road takeoff",
+ "shots": [
+  {"id": 1, "a": 0, "b": 117}, {"id": 2, "a": 117, "b": 272},
+  {"id": 3, "a": 272, "b": 478}, {"id": 4, "a": 478, "b": 582},
+  {"id": 5, "a": 582, "b": 675}, {"id": 6, "a": 675, "b": 820},
+  {"id": 7, "a": 820, "b": 999}, {"id": 8, "a": 999, "b": 1133},
+  {"id": 9, "a": 1133, "b": 1251}, {"id": 10, "a": 1251, "b": 1378},
+  {"id": 11, "a": 1378, "b": 1448}, {"id": 12, "a": 1448, "b": 1614},
+  {"id": 13, "a": 1614, "b": 1724}, {"id": 14, "a": 1724, "b": 1910}
+ ]
+}
